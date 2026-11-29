@@ -1,0 +1,23 @@
+name: 機能提案
+description: AvatarNPCで追加・改善してほしい機能を提案します。
+title: "[機能提案] "
+body:
+  - type: textarea
+    id: use-case
+    attributes:
+      label: 実現したいこと
+      description: どのようなワールドやNPCで使うのか、困っている点を記載してください。
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: 期待する動作
+      description: どの場面でどう動くとよいか、分かる範囲で記載してください。
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: いまの対応方法・補足
+      description: 試した方法や参考になる例があれば記載してください。

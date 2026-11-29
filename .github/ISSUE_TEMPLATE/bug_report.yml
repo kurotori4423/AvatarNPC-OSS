@@ -1,0 +1,61 @@
+name: 不具合報告
+description: AvatarNPCで起きた不具合を報告します。
+title: "[不具合] "
+body:
+  - type: input
+    id: avatarnpc
+    attributes:
+      label: AvatarNPCのバージョン
+      placeholder: 1.0.0
+    validations:
+      required: true
+  - type: input
+    id: unity
+    attributes:
+      label: Unityのバージョン
+      placeholder: 2022.3.22f1
+    validations:
+      required: true
+  - type: input
+    id: worlds
+    attributes:
+      label: VRChat SDK - Worldsのバージョン
+      placeholder: 3.10.4
+    validations:
+      required: true
+  - type: dropdown
+    id: runtime
+    attributes:
+      label: 発生した環境
+      options:
+        - Unity Editor
+        - Unity Play Mode / ClientSim
+        - VRChatクライアント
+        - VCC / Package Manager
+        - その他
+    validations:
+      required: true
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: 再現手順
+      description: 使用したモデルとシーン構成、設定したアクション、問題を起こす操作を記載してください。
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: 期待する動作
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: 実際の動作
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: コンソールログ・画像・補足
+      description: 公開時に共有可能な情報を添付してください。プロジェクト固有の情報や再配布できない素材は除いてください。

@@ -2,6 +2,8 @@
 
 AvatarNPCはVRChatのアバターをNPCとしてワールド内で歩き回らせたり、触れ合ったり、様々な行動をカスタマイズできるUdonSharpシステムです。
 
+[AvatarNPCの利用ガイド](https://kurotori4423.github.io/AvatarNPC-OSS/) · [変更履歴](CHANGELOG.md) · [貢献ガイド](https://github.com/kurotori4423/AvatarNPC-OSS/blob/main/CONTRIBUTING.md)
+
 AvatarNPCには以下の機能があります
 
 - Navmeshを使用したワールド内移動機能（OffmeshLinkにも対応）

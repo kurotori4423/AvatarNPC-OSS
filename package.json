@@ -6,8 +6,10 @@
   "unityRelease": "22f1",
   "description": "A customizable UdonSharp NPC system for VRChat worlds.",
   "license": "MIT",
+  "documentationUrl": "https://kurotori4423.github.io/AvatarNPC-OSS/",
   "author": {
     "name": "kurotori",
+    "email": "42085932+kurotori4423@users.noreply.github.com",
     "url": "https://github.com/kurotori4423"
   },
   "dependencies": {
