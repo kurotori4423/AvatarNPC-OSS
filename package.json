@@ -1,0 +1,27 @@
+{
+  "name": "com.kurotori.avatarnpc",
+  "displayName": "AvatarNPC",
+  "version": "1.0.0",
+  "unity": "2022.3",
+  "unityRelease": "22f1",
+  "description": "A customizable UdonSharp NPC system for VRChat worlds.",
+  "license": "MIT",
+  "author": {
+    "name": "kurotori",
+    "url": "https://github.com/kurotori4423"
+  },
+  "dependencies": {
+    "com.unity.textmeshpro": "3.0.6",
+    "com.unity.ugui": "1.0.0"
+  },
+  "vpmDependencies": {
+    "com.vrchat.worlds": "3.10.4"
+  },
+  "samples": [
+    {
+      "displayName": "Shapell Demo",
+      "description": "A VRChat world scene with a Shapell NPC that patrols between two points.",
+      "path": "Samples~/ShapellDemo"
+    }
+  ]
+}

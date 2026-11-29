@@ -1,0 +1,14 @@
+{
+  "name": "AvatarNPC.Editor",
+  "references": [
+    "AvatarNPC.Runtime",
+    "UdonSharp.Runtime",
+    "UdonSharp.Editor",
+    "VRC.Udon",
+    "Unity.TextMeshPro",
+    "Unity.ugui"
+  ],
+  "includePlatforms": [
+    "Editor"
+  ]
+}
