@@ -11,6 +11,8 @@ title: 自分のモデルをNPCにする
 
 モデル固有の表情を使う場合は **アニメーター設定** で対応するクリップを指定します。**基本設定** では見た目のレイヤーや、NPCに組み込むアクション・トリガーのPrefabを選べます。
 
+標準のステートやモーションの差し替え方は[NPC用Animator Controllerの概要](./animator-controller.md)を参照してください。
+
 ## シーンで歩かせる
 
 1. `Packages/com.kurotori.avatarnpc/Runtime/Prefabs/AgentManager.prefab` をシーンに1つ置きます。
@@ -19,6 +21,7 @@ title: 自分のモデルをNPCにする
 4. Worlds SDKのClientSimを有効にして **Play** を押し、NPCの動きを確認します。
 
 配置例は[シャペルのデモ](./shapell-demo.md)で確認できます。
+NPCの動きや反応を増やすときは、[アクションセッティングの実例](./action-examples.md)を参照してください。
 
 ## 日本語が四角で表示される場合
 
