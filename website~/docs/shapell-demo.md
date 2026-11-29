@@ -7,7 +7,7 @@ title: シャペルのデモを試す
 3. `Assets/Samples/AvatarNPC/<バージョン>/Shapell Demo/Scenes/ShapellDemo.unity` を開きます。
 4. Worlds SDKのClientSimを有効にして **Play** を押します。シャペルがNavMesh上を歩き、2つの地点を往復します。
 
-シーンの `Agent_Shapell`、`AgentManager`、`Patrol Point A`、`Patrol Point B` を確認すると、NPCとアクションの構成を確認できます。
+シーンの `Agent_Shapell`、`AgentManager`、`Patrol Point A`、`Patrol Point B` に、NPCとアクションの設定が入っています。
 
 モデルはシャペル（CC0）、シェーダーはarktoon（MIT）です。Importしたサンプルの `Models/Shapell/LICENSE.txt` と `Shaders/arktoon/LICENSE` に利用条件があります。
 
