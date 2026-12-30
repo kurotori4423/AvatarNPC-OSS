@@ -489,7 +489,7 @@ namespace Kurotori.UdonNPC.Environment
                 m_currentAction = m_environmentManager.GetActionFromID(CurrentActionID);
             }
 
-            Debug.Log($"EnvAgent:[{this.name}] OnArrived[{m_currentAction.name}]");
+            Debug.Log($"EnvAgent:[{this.name}] OnArrived[{(m_currentAction != null ? m_currentAction.name : "INVALID_ACTION")}]");
 
             if (Utilities.IsValid(m_currentAction))
             {
@@ -510,7 +510,7 @@ namespace Kurotori.UdonNPC.Environment
                 }
             }
 
-            Debug.Log($"EnvAgent:[{this.name}] OnArrived[{m_currentAction.name}] END");
+            Debug.Log($"EnvAgent:[{this.name}] OnArrived[{(m_currentAction != null ? m_currentAction.name : "INVALID_ACTION")}] END");
         }
 
         /// <summary>
@@ -972,6 +972,8 @@ namespace Kurotori.UdonNPC.Environment
             Debug.Log($"EnvAgent:[{this.name}] RestartAction -> [{CurrentActionID}]");
 
             m_currentAction = m_environmentManager.GetActionFromID(CurrentActionID);
+
+            if (m_currentAction == null) return;
 
             m_currentAction.StartAction(this);
         }

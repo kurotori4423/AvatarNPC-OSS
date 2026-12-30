@@ -209,11 +209,17 @@ namespace Kurotori.UdonNPC.Environment
         /// IDからアクションを取得
         /// </summary>
         /// <param name="actionID"></param>
-        /// <returns></returns>
+        /// <returns>対応するアクション。IDが範囲外の場合はnullが返却されます。</returns>
         public IEAction GetActionFromID(int actionID)
         {
             if(actionID < 0)
             {
+                return null;
+            }
+
+            if (m_allActions == null || actionID >= m_allActions.Length)
+            {
+                Debug.LogWarning($"EnvironmentAgentManager:[{this.name}] GetActionFromID ActionID [{actionID}] is out of range.");
                 return null;
             }
 
