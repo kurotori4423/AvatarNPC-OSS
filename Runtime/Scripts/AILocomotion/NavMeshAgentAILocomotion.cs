@@ -718,6 +718,9 @@ namespace Kurotori.UdonNPC
                     }
                 }
 
+                // 有効な床がない場合（全て無視するコライダーだった場合など）は座標を更新しない
+                if (float.IsInfinity(nearestDistance)) return;
+
                 var smoothRate = 1.0f - Mathf.Exp(-m_alignGroundSpeed * 10.0f * Time.deltaTime);
 
                 var newPos = transform.position;
