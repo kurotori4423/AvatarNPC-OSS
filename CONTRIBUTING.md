@@ -35,4 +35,11 @@ npm run build
 npm run serve -- --host 127.0.0.1
 ```
 
-ローカルのURLは `http://localhost:3000/AvatarNPC-OSS/` です。CIはZIP、VPM一覧、サイトを別々のArtifactsとして生成します。サイトだけを更新するときは、公開中のVPM一覧をサイトのルートの `index.json` として維持します。
+ローカルのURLは `http://localhost:3000/AvatarNPC-OSS/` です。CIはZIP、VPM一覧、サイトを別々のArtifactsとして生成します。
+
+## 公開する
+
+1. 検証済みのZIPと `index.json` を添付して、GitHub Releaseを公開します。
+2. Actionsの **Deploy documentation and VPM listing** を `main` で手動実行します。
+
+ワークフローは最新のReleaseに添付された `index.json` をサイトのルートに置き、一覧にある全ZIPを公開URLから取得してSHA-256を照合します。サイトだけを更新するときは、手順2だけを実行します。
